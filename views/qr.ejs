@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your QR Code</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card result-card">
+            <div class="header">
+                <h1>Your QR Code is Ready!</h1>
+                <p class="subtitle">Scan this code with any QR code reader</p>
+            </div>
+
+            <div class="qr-display">
+                <div class="qr-wrapper">
+                    <img src="<%=QRUrl%>" alt="Generated QR Code" class="qr-image">
+                </div>
+                <p class="scan-text">☝️ Scan Me</p>
+            </div>
+
+            <div class="action-buttons">
+                <a href="/qrcode" class="btn btn-secondary">
+                    <span>← Generate Another</span>
+                </a>
+                <button class="btn btn-primary" onclick="downloadQR()">
+                    <span>⬇️ Download QR</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function downloadQR() {
+            const link = document.createElement('a');
+            link.href = '<%=QRUrl%>';
+            link.download = 'qrcode.png';
+            link.click();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <div class="header">
+                <h1>QR Code Generator</h1>
+                <p class="subtitle">Convert text into scannable QR codes instantly</p>
+            </div>
+            
+            <form action="/qrcode" method="post" class="qr-form">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        name="url" 
+                        placeholder="Enter your text, URL, or link..." 
+                        class="input-field"
+                        required
+                    >
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <span>Generate QR Code</span>
+                </button>
+            </form>
+
+            <div class="features">
+                <div class="feature-item">
+                    <span class="icon">⚡</span>
+                    <p>Instant Generation</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">🔒</span>
+                    <p>Secure & Private</p>
+                </div>
+                <div class="feature-item">
+                    <span class="icon">📱</span>
+                    <p>Mobile Friendly</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
